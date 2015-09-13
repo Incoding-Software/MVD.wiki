@@ -1,0 +1,27 @@
+Welcome to the MVD wiki!
+GIT URLS
+ssh://[user@]host.xz[:port]/path/to/repo.git/
+
+git://host.xz[:port]/path/to/repo.git/
+
+http[s]://host.xz[:port]/path/to/repo.git/
+
+ftp[s]://host.xz[:port]/path/to/repo.git/
+
+rsync://host.xz/path/to/repo.git/
+ssh://[user@]host.xz[:port]/~[user]/path/to/repo.git/
+
+git://host.xz[:port]/~[user]/path/to/repo.git/
+
+[user@]host.xz:/~[user]/path/to/repo.git/
+/path/to/repo.git/
+
+file:///path/to/repo.git/ gitremote-helpers[1]
+[url "git://git.host.xz/"]
+		insteadOf = host.xz:/path/to/
+		insteadOf = work:
+
+[url "<actual url base>"]
+		pushInsteadOf = <other url base>
+[url "ssh://example.org/"]
+		pushInsteadOf = git://example.org/
